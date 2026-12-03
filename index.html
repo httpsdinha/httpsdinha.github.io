@@ -344,7 +344,7 @@ html:not([data-lang]) .en{display:none!important}
         <div><span>Core</span><span>Python · TypeScript · AWS</span></div>
         <div><span class="pt">Foco</span><span class="en">Focus</span><span>Full stack · LLM</span></div>
         <div><span class="pt">Formação</span><span class="en">Education</span><span class="pt">B.Sc. Eng. de Software · UFMS</span><span class="en">B.Sc. Software Eng. · UFMS</span></div>
-        <div><span class="pt">Idiomas</span><span class="en">Languages</span><span class="pt">Português · Inglês</span><span class="en">Portuguese · English</span></div>
+        <div><span class="pt">Idiomas</span><span class="en">Languages</span><span class="pt">Português · Inglês (leitura técnica)</span><span class="en">Portuguese · English (technical reading)</span></div>
       </div>
     </div>
   </div>
@@ -373,7 +373,7 @@ html:not([data-lang]) .en{display:none!important}
   <p class="sub pt">Projetos profissionais são privados, então descrevo arquitetura e resultado sem expor dados. Projetos com link têm repositório público.</p>
   <p class="sub en">Professional projects are private, so I describe architecture and outcomes without exposing data. Linked projects have public repositories.</p>
   <div class="carousel" data-c="work">
-    <div class="car-head"><h3><span class="pt">Profissional</span><span class="en">Professional</span> <small>6</small></h3>
+    <div class="car-head"><h3><span class="pt">Profissional</span><span class="en">Professional</span> <small>7</small></h3>
       <div class="arrows"><button class="prev" aria-label="anterior">←</button><button class="next" aria-label="próximo">→</button></div></div>
     <div class="track-c">
     <article class="p" data-c="work">
@@ -381,14 +381,27 @@ html:not([data-lang]) .en{display:none!important}
       <div class="top"><span class="cat">LLM · WhatsApp · Meta API</span><span class="lock">🔒 <span class="pt">privado</span><span class="en">private</span></span></div>
       <h3 class="pt">Assistente de LLM para atendimento no WhatsApp</h3><h3 class="en">LLM-powered WhatsApp support assistant</h3>
       <div class="lbl pt">Desafio</div><div class="lbl en">Challenge</div>
-      <p class="pt">Atender clientes no WhatsApp com um assistente de LLM capaz de resolver dúvidas reais com segurança, escalando para humano só quando necessário.</p>
-      <p class="en">Serve customers on WhatsApp with an LLM assistant that resolves real requests safely, escalating to humans only when needed.</p>
+      <p class="pt">Atender clientes no WhatsApp com um assistente de LLM capaz de resolver dúvidas reais com segurança, escalando para humano só quando necessário. Começou no atendimento a proprietários e cresceu para 5 agentes de áreas diferentes.</p>
+      <p class="en">Serve customers on WhatsApp with an LLM assistant that resolves real requests safely, escalating to humans only when needed. It started with property-owner support and grew to 5 agents across different areas.</p>
       <div class="lbl pt">Engenharia</div><div class="lbl en">Engineering</div>
       <p class="pt">Integração com a WhatsApp Business Platform (Meta Cloud API): webhooks, templates e janela de 24h. Arquitetura serverless orientada a eventos, tool calling sobre dados transacionais, guardrails determinísticos contra alucinação, pipeline de RAG e eval harness (golden set) a cada mudança de prompt ou código.</p>
       <p class="en">Integration with the WhatsApp Business Platform (Meta Cloud API): webhooks, message templates and the 24h window. Event-driven serverless architecture, tool calling over transactional data, deterministic anti-hallucination guardrails, a RAG pipeline and an eval harness (golden set) on every prompt or code change.</p>
       <div class="lbl pt">Meu papel</div><div class="lbl en">My role</div>
       <div class="flow"><span class="n pt">Arquitetura</span><span class="n en">Architecture</span><span class="ar">→</span><span class="n pt">Implementação</span><span class="n en">Implementation</span><span class="ar">→</span><span class="n pt">Shadow mode</span><span class="n en">Shadow mode</span><span class="ar">→</span><span class="n g pt">Go-live</span><span class="n g en">Go-live</span><span class="ar">→</span><span class="n pt">Sustentação</span><span class="n en">Operations</span></div>
-      <div class="foot"><div class="chips"><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">SQS</span><span class="chip">Meta Cloud API</span><span class="chip">LLM</span><span class="chip">RAG</span><span class="chip">PostgreSQL</span></div></div>
+      <div class="result"><div><b>~70%</b><span class="pt">das conversas resolvidas sem transbordo</span><span class="en">of conversations resolved without handoff</span></div><div><b>5</b><span class="pt">agentes em produção</span><span class="en">agents in production</span></div></div>
+<div class="foot"><div class="chips"><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">SQS</span><span class="chip">Meta Cloud API</span><span class="chip">LLM</span><span class="chip">RAG</span><span class="chip">PostgreSQL</span></div></div>
+    </article>
+    <article class="p" data-c="work">
+      <div class="media cover c-work"><span>🪖</span></div>
+      <div class="top"><span class="cat">Agents · OpenRig</span><span class="lock">🔒 <span class="pt">privado</span><span class="en">private</span></span></div>
+      <h3>Tropa de Exploração</h3>
+      <p class="pt">Meu time pessoal de 10 agentes de IA no OpenRig, rodando 24/7 numa VPS. Cada agente tem uma cadeira (orquestradora, secretária, investigação, dev, QA, release, entrega, zelador, gabinete e melhoria) e uma orquestradora distribui o trabalho entre eles.</p>
+      <p class="en">My personal team of 10 AI agents on OpenRig, running 24/7 on a VPS. Each agent holds a seat (orchestrator, secretary, investigation, dev, QA, release, delivery, janitor, cabinet and improvement) and an orchestrator routes work between them.</p>
+      <div class="lbl pt">Engenharia</div><div class="lbl en">Engineering</div>
+      <p class="pt">Recebe demandas pelo Slack, responde em meu nome, investiga bugs e incidentes, abre PR, valida em staging e promove. Uma alçada escrita define o que sobe para mim (pessoas, dinheiro, comunicação externa e o que não dá para desfazer) por uma fila com lane humana. Quem revisa nunca é quem construiu, toda decisão fica registrada com prova e forma de desfazer, e cada erro vira regra nova.</p>
+      <p class="en">Takes requests from Slack, replies on my behalf, investigates bugs and incidents, opens PRs, validates on staging and promotes. A written authority policy defines what escalates to me (people, money, external communication and anything irreversible) through a queue with a human lane. Reviewers never review their own work, every decision is logged with proof and a rollback path, and every mistake becomes a new rule.</p>
+      <div class="result"><div><b>10</b><span class="pt">agentes em paralelo</span><span class="en">agents in parallel</span></div><div><b>1 → 5</b><span class="pt">agentes de atendimento sob minha responsabilidade</span><span class="en">support agents under my ownership</span></div></div>
+      <div class="foot"><div class="chips"><span class="chip">OpenRig</span><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">Slack</span><span class="chip">systemd</span><span class="chip">Python</span></div></div>
     </article>
     <article class="p" data-c="work">
       <div class="media cover c-work"><span>🗂️</span></div>
@@ -547,14 +560,18 @@ html:not([data-lang]) .en{display:none!important}
       <ul class="pt">
         <li>Backend serverless orientado a eventos (AWS Lambda, SQS)</li>
         <li>Full stack: APIs REST (FastAPI) e interfaces React</li>
-        <li>Aplicações com LLM: tool calling, RAG, guardrails e evals</li>
+        <li>5 agentes de IA de atendimento em produção, com ~70% das conversas resolvidas sem transbordo humano</li>
+<li>Aplicações com LLM: tool calling, RAG, guardrails e evals</li>
+<li>Tropa de Exploração: meu time de 10 agentes no OpenRig, acionado pelo Slack, que investiga bugs e incidentes e abre PRs, escalando só decisões de alto risco; ampliou minha atuação de 1 para 5 agentes de atendimento em paralelo</li>
         <li>Release engineering: develop → staging → produção</li>
         <li>On-call, resposta a incidentes e post-mortems</li>
       </ul>
       <ul class="en">
         <li>Event-driven serverless backend (AWS Lambda, SQS)</li>
         <li>Full stack: REST APIs (FastAPI) and React UIs</li>
-        <li>LLM applications: tool calling, RAG, guardrails, evals</li>
+        <li>5 customer-support AI agents in production, with ~70% of conversations resolved without human handoff</li>
+<li>LLM applications: tool calling, RAG, guardrails, evals</li>
+<li>Tropa de Exploração: my 10-agent team on OpenRig, triggered from Slack, that investigates bugs and incidents and opens PRs, escalating only high-risk decisions; scaled my ownership from 1 to 5 support agents in parallel</li>
         <li>Release engineering: develop → staging → production</li>
         <li>On-call, incident response and post-mortems</li>
       </ul>
@@ -563,15 +580,15 @@ html:not([data-lang]) .en{display:none!important}
       <div class="mark">L</div>
       <h3>SIGFAP · LEDES/UFMS</h3>
       <div class="meta"><span class="pt">Analista de Qualidade (QA) · ago 2025 — hoje</span><span class="en">QA Analyst · Aug 2025 — present</span></div>
-      <ul class="pt"><li>Testes manuais e automatizados</li><li>Casos de teste derivados de requisitos</li><li>Triagem e reporte de defeitos</li></ul>
-      <ul class="en"><li>Manual and automated testing</li><li>Requirement-driven test case design</li><li>Defect triage and reporting</li></ul>
+      <ul class="pt"><li>Testes manuais e automatizados</li><li>Casos de teste derivados de requisitos</li><li>Triagem e reporte de defeitos</li><li>Documentação do sistema e treinamento das instituições usuárias</li></ul>
+      <ul class="en"><li>Manual and automated testing</li><li>Requirement-driven test case design</li><li>Defect triage and reporting</li><li>System documentation and training for partner institutions</li></ul>
     </div>
     <div class="co reveal" style="--c:#5b2a86">
       <div class="mark">PF</div>
       <h3><span class="pt">Polícia Federal</span><span class="en">Brazilian Federal Police</span></h3>
       <div class="meta"><span class="pt">Estagiária em Computação Forense · ago 2024 — out 2025</span><span class="en">Digital Forensics Intern · Aug 2024 — Oct 2025</span></div>
-      <ul class="pt"><li>Automação de fluxos periciais (Python, Java)</li><li>Aquisição forense de discos e cadeia de custódia</li><li>Extração de evidências de dispositivos móveis</li><li>Manutenção de sistemas e scripts legados</li></ul>
-      <ul class="en"><li>Forensic workflow automation (Python, Java)</li><li>Disk acquisition and chain of custody</li><li>Mobile device evidence extraction</li><li>Legacy systems and scripts maintenance</li></ul>
+      <ul class="pt"><li>Automação de fluxos periciais (Python, Java), poupando ~30 h/ano dos peritos do SETEC</li><li>Aquisição forense de discos e cadeia de custódia</li><li>Extração de evidências de dispositivos móveis</li><li>Manutenção de sistemas e scripts legados</li></ul>
+      <ul class="en"><li>Forensic workflow automation (Python, Java), saving ~30 h/year for SETEC forensic experts</li><li>Disk acquisition and chain of custody</li><li>Mobile device evidence extraction</li><li>Legacy systems and scripts maintenance</li></ul>
     </div>
     <div class="co reveal" style="--c:#c13fd0">
       <div class="mark">N</div>
